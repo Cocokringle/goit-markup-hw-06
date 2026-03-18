@@ -50,8 +50,125 @@
             </li>
           </ul>
         </address>
+
+        <button
+          class="menu-toggle js-open-menu"
+          type="button"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Open mobile menu"
+        >
+          <svg class="menu-icon" width="24" height="24" aria-hidden="true">
+            <use href="./images/icons.svg#menu"></use>
+          </svg>
+        </button>
       </div>
     </header>
+
+    <div class="mobile-menu js-menu-container" id="mobile-menu">
+      <div class="mobile-menu-container">
+        <button
+          class="mobile-menu-close js-close-menu"
+          type="button"
+          aria-label="Close mobile menu"
+        >
+          <svg
+            class="mobile-menu-close-icon"
+            width="8"
+            height="8"
+            aria-hidden="true"
+          >
+            <use href="./images/icons.svg#close"></use>
+          </svg>
+        </button>
+
+        <nav class="mobile-menu-nav" aria-label="Mobile navigation">
+          <ul class="mobile-menu-list">
+            <li class="mobile-menu-item">
+              <a class="mobile-menu-link current" href="./index.html">Studio</a>
+            </li>
+            <li class="mobile-menu-item">
+              <a class="mobile-menu-link" href="">Portfolio</a>
+            </li>
+            <li class="mobile-menu-item">
+              <a class="mobile-menu-link" href="">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="mobile-menu-bottom">
+          <address class="mobile-menu-contacts">
+            <ul class="mobile-menu-contacts-list">
+              <li class="mobile-menu-contacts-item">
+                <a
+                  class="mobile-menu-contact-link mobile-menu-contact-link-accent"
+                  href="tel:+110001111111"
+                  >+11 (000) 111-11-11</a
+                >
+              </li>
+              <li class="mobile-menu-contacts-item">
+                <a
+                  class="mobile-menu-contact-link"
+                  href="mailto:info@devstudio.com"
+                  >info@devstudio.com</a
+                >
+              </li>
+            </ul>
+          </address>
+
+          <ul class="mobile-menu-social-list">
+            <li class="social-media-icon-box">
+              <a class="social-media-link" href="#" aria-label="Instagram">
+                <svg
+                  class="social-media-icon"
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+                >
+                  <use href="./images/icons.svg#instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="social-media-icon-box">
+              <a class="social-media-link" href="#" aria-label="Twitter">
+                <svg
+                  class="social-media-icon"
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+                >
+                  <use href="./images/icons.svg#twitter"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="social-media-icon-box">
+              <a class="social-media-link" href="#" aria-label="Facebook">
+                <svg
+                  class="social-media-icon"
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+                >
+                  <use href="./images/icons.svg#facebook"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="social-media-icon-box">
+              <a class="social-media-link" href="#" aria-label="LinkedIn">
+                <svg
+                  class="social-media-icon"
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+                >
+                  <use href="./images/icons.svg#linkedin"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
     <main>
       <section class="hero-section section">
         <div class="container hero-container">
@@ -147,6 +264,10 @@
                 width="264"
                 height="260"
                 alt="Mark Guerrero Product Designer"
+                srcset="
+                  ./images/mark-guerrero.jpg    1x,
+                  ./images/mark-guerrero@2x.jpg 2x
+                "
                 src="./images/mark-guerrero.jpg"
               />
               <div class="team-person-info-container">
@@ -190,6 +311,7 @@
                 width="264"
                 height="260"
                 alt="Tom Ford Frontend Developer"
+                srcset="./images/tom-ford.jpg 1x, ./images/tom-ford@2x.jpg 2x"
                 src="./images/tom-ford.jpg"
               />
               <div class="team-person-info-container">
@@ -233,6 +355,10 @@
                 width="264"
                 height="260"
                 alt="Camila Garcia Marketing"
+                srcset="
+                  ./images/camila-garcia.jpg    1x,
+                  ./images/camila-garcia@2x.jpg 2x
+                "
                 src="./images/camila-garcia.jpg"
               />
               <div class="team-person-info-container">
@@ -276,6 +402,10 @@
                 width="264"
                 height="260"
                 alt="Daniel Wilson UI Designer"
+                srcset="
+                  ./images/daniel-wilson.jpg    1x,
+                  ./images/daniel-wilson@2x.jpg 2x
+                "
                 src="./images/daniel-wilson.jpg"
               />
               <div class="team-person-info-container">
@@ -326,6 +456,10 @@
                 <img
                   width="360"
                   height="300"
+                  srcset="
+                    ./images/banking-app.jpg    1x,
+                    ./images/banking-app@2x.jpg 2x
+                  "
                   src="./images/banking-app.jpg"
                   alt="Banking App"
                 />
@@ -346,6 +480,10 @@
                 <img
                   width="360"
                   height="300"
+                  srcset="
+                    ./images/cashless-payment.jpg    1x,
+                    ./images/cashless-payment@2x.jpg 2x
+                  "
                   src="./images/cashless-payment.jpg"
                   alt="Cashless Payment"
                 />
@@ -366,6 +504,10 @@
                 <img
                   width="360"
                   height="300"
+                  srcset="
+                    ./images/meditation-app.jpg    1x,
+                    ./images/meditation-app@2x.jpg 2x
+                  "
                   src="./images/meditation-app.jpg"
                   alt="Meditation App"
                 />
@@ -387,6 +529,10 @@
                   width="360"
                   height="300"
                   alt="Taxi Service"
+                  srcset="
+                    ./images/taxi-service.jpg    1x,
+                    ./images/taxi-service@2x.jpg 2x
+                  "
                   src="./images/taxi-service.jpg"
                 />
                 <p class="portfolio-overlay">
@@ -407,6 +553,10 @@
                   width="360"
                   height="300"
                   alt="Screen Illustrations"
+                  srcset="
+                    ./images/screen-illustrations.jpg    1x,
+                    ./images/screen-illustrations@2x.jpg 2x
+                  "
                   src="./images/screen-illustrations.jpg"
                 />
                 <p class="portfolio-overlay">
@@ -427,6 +577,10 @@
                   width="360"
                   height="300"
                   alt="Online Courses"
+                  srcset="
+                    ./images/online-courses.jpg    1x,
+                    ./images/online-courses@2x.jpg 2x
+                  "
                   src="./images/online-courses.jpg"
                 />
                 <p class="portfolio-overlay">
@@ -594,5 +748,6 @@
       </div>
     </div>
     <script src="./js/modal.js"></script>
+    <script src="./js/mobile-menu.js"></script>
   </body>
 </html>
